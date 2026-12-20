@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+type: dataset
+title: "X-ray computed tomography ontology"
+message: "Cite Brent Thompson and the specific ontology and source run used."
+authors:
+  - family-names: Thompson
+    given-names: Brent
+version: pilot-1
+license: CC-BY-4.0
+url: https://ucf-photovoltaics.github.io/xray-computed-tomography/
